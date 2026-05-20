@@ -205,10 +205,6 @@ The lineage view enables:
 
 ![Contour Dashboard](screenshots/03_contour_dashboard.png)
 
-### Sales_Final Dataset
-
-![Sales Final Dataset](screenshots/04_sales_final_dataset.png)
-
 ---
 
 ## Key Learnings
@@ -241,7 +237,6 @@ foundry-sales-analytics-pipeline/
 │   ├── 01_pipeline_builder_workflow.png
 │   ├── 02_data_lineage.png
 │   ├── 03_contour_dashboard.png
-│   └── 04_sales_final_dataset.png
 │
 └── docs/
 ```
