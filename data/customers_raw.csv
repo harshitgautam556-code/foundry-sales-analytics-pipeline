@@ -1,0 +1,51 @@
+customer_id,region,state,city
+C001,West,Washington,Seattle
+C002,Central,Texas,San Antonio
+C003,South,Florida,Jacksonville
+C004,South,Florida,Tampa
+C005,Central,Texas,Abilene
+C006,Central,Texas,Abilene
+C007,East,New York,Buffalo
+C008,Central,Texas,Houston
+C009,South,Florida,Jacksonville
+C010,West,California,San Jose
+C011,West,California,San Jose
+C012,West,Washington,Seattle
+C013,South,Florida,Miami
+C014,West,California,San Jose
+C015,West,Arizona,Phoenix
+C016,West,Arizona,Phoenix
+C017,West,Washington,Seattle
+C018,East,Pennsylvania,Philadelphia
+C019,South,Florida,Jacksonville
+C020,West,Arizona,Phoenix
+C021,Central,Texas,Houston
+C022,East,New York,Buffalo
+C023,East,Pennsylvania,Philadelphia
+C024,West,California,San Jose
+C025,West,Arizona,Phoenix
+C026,West,Washington,Seattle
+C027,West,California,San Jose
+C028,East,New York,Buffalo
+C029,West,California,San Jose
+C030,West,Arizona,Phoenix
+C031,West,California,San Jose
+C032,West,Washington,Seattle
+C033,Central,Texas,Dallas
+C034,West,Arizona,Phoenix
+C035,Central,Texas,Dallas
+C036,West,Arizona,Phoenix
+C037,East,New York,Buffalo
+C038,East,New York,Buffalo
+C039,South,Florida,Miami
+C040,East,Pennsylvania,Philadelphia
+C041,West,Washington,Seattle
+C042,West,Washington,Seattle
+C043,West,California,San Jose
+C044,West,California,San Jose
+C045,South,Florida,Miami
+C046,East,New York,Buffalo
+C047,West,Washington,Seattle
+C048,West,Washington,Seattle
+C049,West,Arizona,Phoenix
+C050,South,Florida,Jacksonville
